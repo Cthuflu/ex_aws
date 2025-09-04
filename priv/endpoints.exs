@@ -56,6 +56,29 @@ chime_voice_regions = [
         "protocols" => ["https"],
         "signatureVersions" => ["v4"]
       },
+      "dnsSuffix" => "io.cloud.ovh.us",
+      "partition" => "ovh",
+      "partitionName" => "OVHCloud S3 Compatible",
+      "regionRegex" => "^\\w\\-\\w+\\-\\w+$",
+      "regions" => %{
+        "us-east-va" => %{"description" => "US East (Virginia)"},
+        "us-west-or" => %{"description" => "US West (Oregon)"}
+      },
+      "services" => %{
+        "s3" => %{
+          "endpoints" => %{
+            "us-east-va" => %{},
+            "us-west-or" => %{},
+          }
+        }
+      }
+    },
+    %{
+      "defaults" => %{
+        "hostname" => "{service}.{region}.{dnsSuffix}",
+        "protocols" => ["https"],
+        "signatureVersions" => ["v4"]
+      },
       "dnsSuffix" => "amazonaws.com",
       "partition" => "aws",
       "partitionName" => "AWS Standard",

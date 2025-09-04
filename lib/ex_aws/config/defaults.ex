@@ -123,6 +123,7 @@ defmodule ExAws.Config.Defaults do
 
   defp partitions(),
     do: [
+      {~r/^us\-\w+\-\w+$/, "ovh"},
       {~r/^(us|eu|af|ap|sa|ca|me)\-\w+-\d?-?\w+$/, "aws"},
       {~r/^cn\-\w+\-\d+$/, "aws-cn"},
       {~r/^us\-gov\-\w+\-\d+$/, "aws-us-gov"}
